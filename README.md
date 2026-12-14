@@ -22,7 +22,7 @@ My solutions and practice from Codeforces, USACO, LeetCode, and other algorithmi
 A full-stack website I'm developing for a friend's business, hosted on Cloudflare Pages. Features a custom static build system, Discord OAuth2 authentication, signed session management, and a private staff portal. 
 
 🤖 **[Cambridge Battlecode, Autumn 2026](https://github.com/MohammadAlkurd/Camb-battle-code)**  
-My team's C++ submission for Cambridge Battlecode. We placed **196th out of 831 teams**. Working with **[Team Palestine](https://2026a.battlecode.co.uk/game/team/c877bb23-a84a-4989-bd01-a88511d92cae)** taught me a lot about autonomous agents, systematic experimentation, and team collaboration.
+My team's C++ submission for Cambridge Battlecode. We placed **186th out of 831 teams**. Working with **[Team Palestine](https://2026a.battlecode.co.uk/game/team/c877bb23-a84a-4989-bd01-a88511d92cae)** taught me a lot about autonomous agents, systematic experimentation, and team collaboration.
 
 
 ### A few things I'm interested in
